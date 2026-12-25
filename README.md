@@ -39,7 +39,7 @@ flutter analyze
 
 - **Android** : la CI fabrique un APK à chaque push. Sur GitHub : Actions, dernière exécution, « bousscar-apk ». L'APK est signé avec une clé de test qui change à chaque fois : désinstaller l'ancienne version avant d'installer la nouvelle.
 - **iPhone** : il faut un Mac avec Xcode.
-- **Web** (pour les tests, avec Chrome) : `flutter build web`. Le navigateur ne donne accès à la boussole et au GPS qu'en HTTPS.
+- **Web** (pour les tests, avec Chrome) : <https://simong88.github.io/bousscar/>, mis à jour à chaque push.
 
 ## Avant une publication
 
