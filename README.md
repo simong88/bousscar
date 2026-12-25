@@ -37,7 +37,7 @@ flutter analyze
 
 ## Tester sur un téléphone
 
-- **Android** : la CI fabrique un APK à chaque push. Sur GitHub : Actions, dernière exécution, « bousscar-apk ». L'APK est signé avec une clé de test qui change à chaque fois : désinstaller l'ancienne version avant d'installer la nouvelle.
+- **Android** : l'APK est fabriqué sur demande. Sur GitHub : Actions, « APK Android », « Run workflow », puis télécharger « bousscar-apk » une fois l'exécution terminée. L'APK est signé avec une clé de test qui change à chaque fois : désinstaller l'ancienne version avant d'installer la nouvelle.
 - **iPhone** : il faut un Mac avec Xcode.
 - **Web** (pour les tests, avec Chrome) : <https://simong88.github.io/bousscar/>, mis à jour à chaque push.
 

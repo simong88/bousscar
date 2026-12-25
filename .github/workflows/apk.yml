@@ -1,0 +1,27 @@
+name: APK Android
+
+# Long à fabriquer : uniquement sur demande, depuis l'onglet Actions.
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.47.7
+          cache: true
+      - run: flutter build apk --release
+      - uses: actions/upload-artifact@v7
+        with:
+          name: bousscar-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
